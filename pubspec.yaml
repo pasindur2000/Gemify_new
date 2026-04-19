@@ -1,0 +1,43 @@
+name: gemify
+description: "A new Flutter project."
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  image_picker: ^0.8.7+4
+  cupertino_icons: ^1.0.8
+  http: ^1.5.0
+  firebase_core: ^4.1.0
+  firebase_auth: ^6.0.2
+  cloud_firestore: ^6.0.1
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.2.2
+  share_plus: ^7.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/announcements/banner1.png
+    - assets/announcements/banner2.png
+    - assets/announcements/banner3.png
+    - assets/images/gem_sample.png
+    - assets/images/shop_banner.jpg
+    - assets/images/shop_profile.png
+    - assets/images/gem_sample_2.png
+    - assets/images/gem_sample_3.png
+    - assets/images/gem_sample_4.png
